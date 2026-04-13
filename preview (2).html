@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IVA y Servicios Digitales</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#0b1220;
+    color:#e5e7eb;
+    overflow:hidden;
+}
+
+header{
+    padding:18px;
+    text-align:center;
+    background:linear-gradient(135deg,#111827,#0b1220);
+    border-bottom:1px solid #1f2937;
+}
+
+header h1{
+    margin:0;
+    font-size:20px;
+}
+
+header p{
+    font-size:13px;
+    opacity:0.7;
+}
+
+/* PROGRESO */
+.progress{
+    height:4px;
+    background:#1f2937;
+}
+
+.bar{
+    height:4px;
+    width:0%;
+    background:#38bdf8;
+    transition:0.4s;
+}
+
+/* CONTENEDOR */
+.container{
+    position:relative;
+    width:100%;
+    height:calc(100vh - 110px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* SLIDES */
+.slide{
+    position:absolute;
+    width:90%;
+    max-width:720px;
+    background:#111827;
+    border:1px solid #1f2937;
+    border-radius:16px;
+    padding:22px;
+
+    opacity:0;
+    transform:translateX(60px);
+    transition:0.5s ease;
+    pointer-events:none;
+}
+
+.slide.active{
+    opacity:1;
+    transform:translateX(0);
+    pointer-events:auto;
+}
+
+.highlight{
+    margin-top:12px;
+    padding:12px;
+    background:#0b1220;
+    border-left:3px solid #38bdf8;
+    border-radius:10px;
+}
+
+/* NAV */
+.nav{
+    position:absolute;
+    bottom:18px;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+button{
+    padding:10px 14px;
+    border:none;
+    border-radius:10px;
+    background:#38bdf8;
+    color:#0b1220;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:disabled{
+    opacity:0.3;
+    cursor:not-allowed;
+}
+
+footer{
+    position:absolute;
+    bottom:4px;
+    width:100%;
+    text-align:center;
+    font-size:11px;
+    opacity:0.5;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>IVA y Servicios Digitales</h1>
+    <p>Explicación interactiva</p>
+</header>
+
+<div class="progress">
+    <div class="bar" id="bar"></div>
+</div>
+
+<div class="container">
+
+    <!-- 1 -->
+    <div class="slide active">
+        <h2>🧾 ¿Qué es el IVA?</h2>
+        <p>El Impuesto al Valor Agregado (IVA) es un impuesto incluido en el precio de productos y servicios.</p>
+        <div class="highlight">No se paga aparte, ya está dentro del precio final.</div>
+    </div>
+
+    <!-- 2 -->
+    <div class="slide">
+        <h2>💰 ¿Para qué sirve?</h2>
+        <p>Es una de las principales fuentes de ingresos del Estado.</p>
+           <div class="highlight">Financiamiento público</div>
+            <p>Se utiliza para salud, educación e infraestructura.</p>
+        </div>
+    
+    <!-- 3 -->
+    <div class="slide">
+        <h2>📊 Tasa del IVA</h2>
+        <p>En Paraguay generalmente es 10% o 5% según el tipo de producto.</p>
+        <div class="highlight">El porcentaje ya está incluido en el precio que pagas.</div>
+    </div>
+
+    <!-- 4 -->
+    <div class="slide">
+        <h2>👤 ¿Quién lo paga?</h2>
+         <p>El consumidor paga el precio final, la empresa recauda el IVA y luego lo transfiere al Estado.</p>
+            <div class="tag">Consumo → Recaudación → Estado</div>
+        </div>
+    
+
+    <!-- 5 -->
+    <div class="slide">
+        <h2>🔎 ¿Siempre es visible?</h2>
+        <p>En facturas físicas y electrónicas el IVA suele aparecer desglosado.</p>
+
+        <div class="highlight">
+            ✔ En algunos casos como en compras online esto puede variar y no ser visible.<br>
+          
+        </div>
+
+        <p>
+            Por ejemplo en servicios digitales que se muestran a continuación.
+        </p>
+    </div>
+
+    <!-- 6 -->
+    <div class="slide">
+        <h2>🌐 Servicios digitales</h2>
+        <p>Incluyen plataformas como streaming, música, aplicaciones de compra o redes sociales.</p>
+        <div class="highlight">Ejemplos: Netflix, Spotify, apps (Google, Amazon) y suscripciones.</div>
+    </div>
+
+    <!-- 7 -->
+    <div class="slide">
+        <h2>💳 IVA en servicios digitales</h2>
+        <p>El IVA se aplica también en servicios digitales según la plataforma.</p>
+
+        <div class="highlight">
+            📱 Apps de pago: pueden mostrar el impuesto antes del pago<br>
+            🎬 Suscripciones: suele no mostrarse en pantalla inicial
+        </div>
+
+        <p>
+            En muchos casos aparece luego en el resumen bancario como:
+            <br><b>“IVA Ley 6380 – Servicio Digital”</b>
+        </p>
+    </div>
+
+    <!-- 8 -->
+    <div class="slide">
+        <h2>📱 Impacto en consumo</h2>
+        <p>El IVA en servicios digitales puede influir en decisiones de gasto sin ser evidente.</p>
+
+        <div class="highlight">
+            Ejemplo: El monto extra del IVA digital de varias suscripciones pequeñas pueden aumentar el gasto mensual total.
+        </div>
+
+        <p>
+            Algunas personas comparan precios finales o reducen servicios al considerar impuestos incluidos.
+        </p>
+    </div>
+
+    <!-- 9 -->
+    <div class="slide">
+        <h2>🏛️ Importancia</h2>
+        <p>Es uno de los impuestos más importantes porque se cobra en el consumo diario.</p>
+        <div class="highlight">Permite recaudar de forma constante sin grandes pagos únicos.</div>
+    </div>
+
+    <!-- 10 -->
+    <div class="slide">
+        <h2>⚖️ Idea central</h2>
+        <p>El sistema se basa en una lógica simple de contribución.</p>
+        <div class="highlight">Quien más consume, más aporta al sistema tributario.</div>
+    </div>
+
+    <!-- 11 -->
+<div class="slide">
+    <h2>📌 Conclusión</h2>
+
+    <p>
+        El IVA forma parte de muchas decisiones de consumo diario, incluso cuando no es directamente visible.
+    </p>
+
+    <div class="highlight">
+        Esto influye en cómo las personas perciben los precios reales y en su comprensión del costo total de lo que consumen.
+    </div>
+
+    <p>
+        Entenderlo permite interpretar mejor cuánto se paga realmente en cada compra o servicio.
+    </p>
+</div>
+
+<div class="nav">
+    <button id="prev">⬅ Anterior</button>
+    <button id="next">Siguiente ➡</button>
+</div>
+
+<footer>
+    Usa flechas del teclado ← →
+</footer>
+
+<script>
+let index = 0;
+const slides = document.querySelectorAll(".slide");
+const bar = document.getElementById("bar");
+const prevBtn = document.getElementById("prev");
+const nextBtn = document.getElementById("next");
+
+function show(i){
+    slides.forEach((s, idx)=>{
+        s.classList.remove("active");
+        if(idx === i){
+            s.classList.add("active");
+        }
+    });
+
+    bar.style.width = (i/(slides.length-1))*100 + "%";
+
+    prevBtn.disabled = i === 0;
+    nextBtn.disabled = i === slides.length-1;
+}
+
+function next(){
+    if(index < slides.length-1){
+        index++;
+        show(index);
+    }
+}
+
+function prev(){
+    if(index > 0){
+        index--;
+        show(index);
+    }
+}
+
+nextBtn.onclick = next;
+prevBtn.onclick = prev;
+
+/* teclado */
+document.addEventListener("keydown", (e)=>{
+    if(e.key === "ArrowRight") next();
+    if(e.key === "ArrowLeft") prev();
+});
+
+show(index);
+</script>
+
+</body>
+</html>
